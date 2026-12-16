@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "pairs": 144,
+  "input_feature_files": 184,
+  "nearest_neighbor_direction_decisions": 589824,
+  "maximum_quaternion_rotation_difference_degrees": 5.732755936627143e-11,
+  "maximum_hull_fraction_difference": 1.1102230246251565e-16,
+  "independence": "No collector/helper imports. Float64 brute-force NN, eigen-quaternions, monotone-chain shoelace hull, source matrices and independent policy selection."
+}

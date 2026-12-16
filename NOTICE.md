@@ -1,0 +1,5 @@
+# Sources and rights
+
+Scientific reference: Yuhe Jin, Dmytro Mishkin, Anastasiia Mishchuk, Jiri Matas, Pascal Fua, Kwang Moo Yi and Eduard Trulls, Image Matching Across Wide Baselines: From Paper to Practice, arXiv:2003.01587v5. Reference implementation consulted at https://github.com/ubc-vision/image-matching-benchmark , commit d6953b32e07e3545ebd50ae52887cc7c91e433a1 (Apache License2.0). Its LICENSE is retained as THIRD_PARTY_LICENSE.txt. Camera-pose evaluation follows that source, with modern OpenCV solver details explicitly different.
+
+Data source: official IMW2020 public validation archive, https://www.cs.ubc.ca/research/kmyi_data/imw2020/ValidationData/imw2020-valid.tar.gz . Source manifests and acquisition receipts identify the release. Original photographs and paper PDFs are not redistributed. Apache licensing for benchmark code is not a grant over source photographs. Numerical keypoints, descriptors and camera matrices are provided for reproducibility of the bounded study with source attribution, not as a relicensed photo collection. No claim of professor endorsement.

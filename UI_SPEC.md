@@ -1,0 +1,9 @@
+# Pair Compass interface contract
+
+A photographic contact-sheet desk without redistributing photographs: cream paper, oxblood ink, ochre support polygons and restrained cobalt for the second image. Georgia display lettering and locally available Trebuchet body avoid external font requests. Asymmetric question/finding opening; one honest negative finding, then an actionable geometry inspector. Fine coordinate grids are functional plotting guides. Distinct from previous timing surfaces.
+
+The main plot uses actual released-image aspect ratios, measured feature coordinates and hulls. It samples at most150 matches deterministically for legibility; all computed statistics use full matches. Estimator inliers are not verified physical correspondences. The rendered lines do not imply a successful 3D reconstruction. A user-triggered finite correspondence sweep supports Step and reduced-motion; stops offscreen/on tab hide. Exact table and full numerical source in repository accompany graphics.
+
+Four policy count bars, held-out/calibration and scene filters, case selector, match inspection, source-bound notes, persistence and actual JSON export form the application. Policy labels distinguish calibration-matched coverage from unequal held-out coverage. No tuning from website controls. Details reveal protocol/source/limitations rather than a long default report. Loading/error/retry/empty/storage-failure states; keyboard skip link, strong focus, native labeled fields; phone/tablet/200% text before publication. Floating editor inherited infrastructure with source/styles/Cancel, never changes scientific results.
+
+Manual spoken-reader, OS reduced-motion and independent visual contrast testing are separate gaps unless actually executed. Apply UI normal-mode and Humanizer copy guidance; do not claim a full skill certification or standalone Unslop audit.

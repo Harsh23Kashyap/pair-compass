@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "versions": {
+    "opencv": "4.13.0",
+    "numpy": "2.4.4"
+  },
+  "synthetic_pose_errors": {
+    "rotation_degrees": 7.243503366579995e-05,
+    "translation_axis_degrees": 0.00072478544010504,
+    "max_degrees": 0.00072478544010504
+  },
+  "known_hull_fraction": 0.25,
+  "identity_descriptor_matches": 8,
+  "translation_sign_invariance": true,
+  "usac_parameters": {
+    "confidence": 0.999999,
+    "final_polisher": 3,
+    "final_polisher_iterations": 3,
+    "isParallel": false,
+    "loIterations": 10,
+    "loMethod": 4,
+    "loSampleSize": 14,
+    "maxIterations": 20000,
+    "neighborsSearch": 1,
+    "randomGeneratorState": 77,
+    "sampler": 0,
+    "score": 2,
+    "threshold": 1.25
+  },
+  "scope": "Synthetic geometry/API checks only, no real-image matching outcomes"
+}

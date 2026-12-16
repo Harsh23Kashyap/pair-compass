@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "images": 184,
+  "arrays": 1288,
+  "comparison": "Exact dtype, shape and array values from independent raw-image extraction; ZIP container timestamps excluded."
+}

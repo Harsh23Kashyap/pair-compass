@@ -1,0 +1,291 @@
+{
+  "calibration": {
+    "pairs": 48,
+    "pose_failures": 0,
+    "AA1_to_10": [
+      0.3125,
+      0.4791666666666667,
+      0.5625,
+      0.5833333333333334,
+      0.5833333333333334,
+      0.6041666666666666,
+      0.6458333333333334,
+      0.6458333333333334,
+      0.6666666666666666,
+      0.6666666666666666
+    ],
+    "mAA10": 0.575,
+    "policies": {
+      "all_valid": {
+        "accepted": 48,
+        "correct_accepted": 32,
+        "wrong_accepted": 16,
+        "review": 0,
+        "coverage": 1.0,
+        "accepted_error_rate": 0.3333333333333333
+      },
+      "count20": {
+        "accepted": 45,
+        "correct_accepted": 31,
+        "wrong_accepted": 14,
+        "review": 3,
+        "coverage": 0.9375,
+        "accepted_error_rate": 0.3111111111111111
+      },
+      "matched_count": {
+        "accepted": 36,
+        "correct_accepted": 30,
+        "wrong_accepted": 6,
+        "review": 12,
+        "coverage": 0.75,
+        "accepted_error_rate": 0.16666666666666666
+      },
+      "spatial": {
+        "accepted": 36,
+        "correct_accepted": 26,
+        "wrong_accepted": 10,
+        "review": 12,
+        "coverage": 0.75,
+        "accepted_error_rate": 0.2777777777777778
+      }
+    }
+  },
+  "heldout": {
+    "pairs": 96,
+    "pose_failures": 0,
+    "AA1_to_10": [
+      0.11458333333333333,
+      0.20833333333333334,
+      0.28125,
+      0.3333333333333333,
+      0.3645833333333333,
+      0.3854166666666667,
+      0.3958333333333333,
+      0.40625,
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "mAA10": 0.33229166666666665,
+    "policies": {
+      "all_valid": {
+        "accepted": 96,
+        "correct_accepted": 40,
+        "wrong_accepted": 56,
+        "review": 0,
+        "coverage": 1.0,
+        "accepted_error_rate": 0.5833333333333334
+      },
+      "count20": {
+        "accepted": 89,
+        "correct_accepted": 40,
+        "wrong_accepted": 49,
+        "review": 7,
+        "coverage": 0.9270833333333334,
+        "accepted_error_rate": 0.550561797752809
+      },
+      "matched_count": {
+        "accepted": 68,
+        "correct_accepted": 35,
+        "wrong_accepted": 33,
+        "review": 28,
+        "coverage": 0.7083333333333334,
+        "accepted_error_rate": 0.4852941176470588
+      },
+      "spatial": {
+        "accepted": 86,
+        "correct_accepted": 38,
+        "wrong_accepted": 48,
+        "review": 10,
+        "coverage": 0.8958333333333334,
+        "accepted_error_rate": 0.5581395348837209
+      }
+    }
+  },
+  "by_scene": {
+    "sacre_coeur": {
+      "pairs": 48,
+      "pose_failures": 0,
+      "AA1_to_10": [
+        0.3125,
+        0.4791666666666667,
+        0.5625,
+        0.5833333333333334,
+        0.5833333333333334,
+        0.6041666666666666,
+        0.6458333333333334,
+        0.6458333333333334,
+        0.6666666666666666,
+        0.6666666666666666
+      ],
+      "mAA10": 0.575,
+      "policies": {
+        "all_valid": {
+          "accepted": 48,
+          "correct_accepted": 32,
+          "wrong_accepted": 16,
+          "review": 0,
+          "coverage": 1.0,
+          "accepted_error_rate": 0.3333333333333333
+        },
+        "count20": {
+          "accepted": 45,
+          "correct_accepted": 31,
+          "wrong_accepted": 14,
+          "review": 3,
+          "coverage": 0.9375,
+          "accepted_error_rate": 0.3111111111111111
+        },
+        "matched_count": {
+          "accepted": 36,
+          "correct_accepted": 30,
+          "wrong_accepted": 6,
+          "review": 12,
+          "coverage": 0.75,
+          "accepted_error_rate": 0.16666666666666666
+        },
+        "spatial": {
+          "accepted": 36,
+          "correct_accepted": 26,
+          "wrong_accepted": 10,
+          "review": 12,
+          "coverage": 0.75,
+          "accepted_error_rate": 0.2777777777777778
+        }
+      }
+    },
+    "st_peters_square": {
+      "pairs": 48,
+      "pose_failures": 0,
+      "AA1_to_10": [
+        0.10416666666666667,
+        0.14583333333333334,
+        0.20833333333333334,
+        0.25,
+        0.2708333333333333,
+        0.2916666666666667,
+        0.2916666666666667,
+        0.3125,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "mAA10": 0.25416666666666665,
+      "policies": {
+        "all_valid": {
+          "accepted": 48,
+          "correct_accepted": 16,
+          "wrong_accepted": 32,
+          "review": 0,
+          "coverage": 1.0,
+          "accepted_error_rate": 0.6666666666666666
+        },
+        "count20": {
+          "accepted": 41,
+          "correct_accepted": 16,
+          "wrong_accepted": 25,
+          "review": 7,
+          "coverage": 0.8541666666666666,
+          "accepted_error_rate": 0.6097560975609756
+        },
+        "matched_count": {
+          "accepted": 28,
+          "correct_accepted": 15,
+          "wrong_accepted": 13,
+          "review": 20,
+          "coverage": 0.5833333333333334,
+          "accepted_error_rate": 0.4642857142857143
+        },
+        "spatial": {
+          "accepted": 40,
+          "correct_accepted": 16,
+          "wrong_accepted": 24,
+          "review": 8,
+          "coverage": 0.8333333333333334,
+          "accepted_error_rate": 0.6
+        }
+      }
+    },
+    "reichstag": {
+      "pairs": 48,
+      "pose_failures": 0,
+      "AA1_to_10": [
+        0.125,
+        0.2708333333333333,
+        0.3541666666666667,
+        0.4166666666666667,
+        0.4583333333333333,
+        0.4791666666666667,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "mAA10": 0.4104166666666667,
+      "policies": {
+        "all_valid": {
+          "accepted": 48,
+          "correct_accepted": 24,
+          "wrong_accepted": 24,
+          "review": 0,
+          "coverage": 1.0,
+          "accepted_error_rate": 0.5
+        },
+        "count20": {
+          "accepted": 48,
+          "correct_accepted": 24,
+          "wrong_accepted": 24,
+          "review": 0,
+          "coverage": 1.0,
+          "accepted_error_rate": 0.5
+        },
+        "matched_count": {
+          "accepted": 40,
+          "correct_accepted": 20,
+          "wrong_accepted": 20,
+          "review": 8,
+          "coverage": 0.8333333333333334,
+          "accepted_error_rate": 0.5
+        },
+        "spatial": {
+          "accepted": 46,
+          "correct_accepted": 22,
+          "wrong_accepted": 24,
+          "review": 2,
+          "coverage": 0.9583333333333334,
+          "accepted_error_rate": 0.5217391304347826
+        }
+      }
+    }
+  },
+  "policy": {
+    "calibration_file_sha256": "bbeab1ed584f94530f3e8957fa2eca4e75c47ac3c27ae751ca516a5b293614c6",
+    "calibration_pairs": 48,
+    "spatial_threshold": 0.1,
+    "minimum_inliers": 20,
+    "spatial_calibration_accepted": 36,
+    "matched_count_threshold": 41,
+    "matched_count_calibration_accepted": 36,
+    "selection": "Only counts/support and pose-existence flags used; no GT pose-error labels; ties pick larger count threshold",
+    "heldout_inspected": false
+  },
+  "limitations": [
+    "Single modern RootSIFT/USAC reference variant, not full original benchmark or neural-state-of-art reproduction.",
+    "144fixedprovider-eligiblePhotoTourismpairs; held-out means scenes disjoint from calibration, not a hidden challenge test set.",
+    "Pairs share images and onlytwoheldoutlandmarks; no population/IID-pair confidence interval or reliability certificate.",
+    "Camera poses are COLMAP pseudo-groundtruth; F-inliers and epipolar residuals are not verified physical matches."
+  ],
+  "primary": {
+    "wrong_accept_difference_spatial_minus_matched_count": 15,
+    "correct_accept_loss_matched_count_minus_spatial": -3,
+    "maximum_allowed_correct_loss_for_pilot_usefulness": 4.800000000000001,
+    "registered_pilot_usefulness_met": false,
+    "scope": "Descriptive counts on fixed96heldoutpairs; coverage must be read alongside risk."
+  },
+  "heldout_joint": {
+    "spatial_only_wrong": 15,
+    "both_wrong": 33,
+    "both_correct": 35,
+    "spatial_only_correct": 3,
+    "neither_wrong": 8,
+    "neither_correct": 2
+  }
+}

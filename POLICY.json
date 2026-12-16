@@ -1,0 +1,11 @@
+{
+  "calibration_file_sha256": "bbeab1ed584f94530f3e8957fa2eca4e75c47ac3c27ae751ca516a5b293614c6",
+  "calibration_pairs": 48,
+  "spatial_threshold": 0.1,
+  "minimum_inliers": 20,
+  "spatial_calibration_accepted": 36,
+  "matched_count_threshold": 41,
+  "matched_count_calibration_accepted": 36,
+  "selection": "Only counts/support and pose-existence flags used; no GT pose-error labels; ties pick larger count threshold",
+  "heldout_inspected": false
+}

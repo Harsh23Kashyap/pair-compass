@@ -1,0 +1,1474 @@
+[
+  {
+    "id": "reichstag__05461164_9050854768",
+    "feature_file": "data/features/reichstag__05461164_9050854768.npz",
+    "raw_sha256": "3887a671565f2eca67576582400a70123be7511be71a58999bb4737bcc7ec6f0",
+    "feature_sha256": "e570123da6256151714a5cd3da76377c1ea4ef1500332fa91b7efab3f413f7ae",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__05534141_6340060522",
+    "feature_file": "data/features/reichstag__05534141_6340060522.npz",
+    "raw_sha256": "171d1538a108251ae15b2aafdaaf62e43e13106a3bb91c8ae26869731c30485e",
+    "feature_sha256": "7e365ffd2403dfd0d682a04961bc7b34cfeb423acaa56beacacb806b461e30d2",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__05545431_1341290848",
+    "feature_file": "data/features/reichstag__05545431_1341290848.npz",
+    "raw_sha256": "518ac285222083708615040053112f8538a38ed58b57060d2353c4548b0b116b",
+    "feature_sha256": "a645bd16f20da8fda3af05294cd9dfcea3ccaf12a93d23e28f30b42b697a7bd2",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__05866831_3427466899",
+    "feature_file": "data/features/reichstag__05866831_3427466899.npz",
+    "raw_sha256": "542d3d935acbd6b7fba9f7817b1553f2cbb88119c4ecb06a4a95e952659e5ce9",
+    "feature_sha256": "725937096a1338dd05293c432356d082260f5ac77e3f0c504fbe794da2ba582a",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__05936329_2458217347",
+    "feature_file": "data/features/reichstag__05936329_2458217347.npz",
+    "raw_sha256": "731ed94d14761cecd20f81551201494f5ce73858d6f072e5ea880b2f7d030f88",
+    "feature_sha256": "d1663b85d5a53a8616ec12a987c31b7b0f3d53ea9efe5d55d70143de68e8d415",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__05978621_9257964873",
+    "feature_file": "data/features/reichstag__05978621_9257964873.npz",
+    "raw_sha256": "6b68577565d84d63f0ac89cdc0d0b86cb24bf33323c40356e447467359a92e36",
+    "feature_sha256": "2dee424c06294bdddae5d1da016540341a4b477e7d0d5367d4cfb5b372078b36",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__06030835_119872882",
+    "feature_file": "data/features/reichstag__06030835_119872882.npz",
+    "raw_sha256": "bae4e68eb99a9b20737a7aab84c5f43017b0ab5448f1597bfa044354ececd11a",
+    "feature_sha256": "f9bcf79f6da0be5fbae414f0d2e9aebe372cfe47bbc4edeb33580861920c37c5",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__06229406_8584869180",
+    "feature_file": "data/features/reichstag__06229406_8584869180.npz",
+    "raw_sha256": "203991099df61a15f2fb15314598d7c986af19aa421710f700e93755e8d0c1b3",
+    "feature_sha256": "faa7a4a4494153e4aa93aa319c307dc80d250c68767bb7c9849ecba9c586bbb0",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__06373813_9127207861",
+    "feature_file": "data/features/reichstag__06373813_9127207861.npz",
+    "raw_sha256": "a3acadba0f211ad56bf44991d6cbdff3a8edc2965e768bf8e784bd8cc5e51ba4",
+    "feature_sha256": "bc23ad8d5598116a02e24dd9a959e64fa3c35ce15549d3b7a99e957caeece06d",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__06796518_2036664706",
+    "feature_file": "data/features/reichstag__06796518_2036664706.npz",
+    "raw_sha256": "775464bc86d6bfe6c0f30b22aed690b82e038873b093b9fb4f03776d1c71ef0e",
+    "feature_sha256": "a1764c0cb01a3b60af46862359d9d1d4c34b68e82ff9b9dd295d82f2c3350566",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__06857713_2570944910",
+    "feature_file": "data/features/reichstag__06857713_2570944910.npz",
+    "raw_sha256": "bdcd31d632650caab50b6ce6e59bf97e0ffc5caf7f349d29a67878e916f9e191",
+    "feature_sha256": "5c13b6750c16ee31d582bf492a74a8cdf0b4a0a6917205c3bcd4afdc16cddfa4",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__19799508_3094174298",
+    "feature_file": "data/features/reichstag__19799508_3094174298.npz",
+    "raw_sha256": "bb349ca8309e50c16b56943527b231601a7747ed70c99041bad73d3e2352d293",
+    "feature_sha256": "e7e97b01135d6b80c1e890a86f2667014dd8cdf9075c6c6d9d57c88590406438",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__19812646_389634613",
+    "feature_file": "data/features/reichstag__19812646_389634613.npz",
+    "raw_sha256": "e0e163ffca1725095493f2b55df43d700dea435c5a444e22c0490a5158276381",
+    "feature_sha256": "7d8aa476e525c3be3264c753b1b0024a4a74c1e889a2e826b7b143c55eadc317",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__20099963_3586531606",
+    "feature_file": "data/features/reichstag__20099963_3586531606.npz",
+    "raw_sha256": "802b95dc395dcbc0db931e8e2c29073fb2866495a8ed340efbe7e0a3497acb1f",
+    "feature_sha256": "3ff2824424709e43f0b8367ef176610a0a9c8e3ccc5630d5f526588bad0018a5",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__20329925_5164269072",
+    "feature_file": "data/features/reichstag__20329925_5164269072.npz",
+    "raw_sha256": "01931e3290cd2ed048093718247702263bfb05181845b74c70f9ba2a9b50d0e0",
+    "feature_sha256": "9bcb07754e9ca540c220907027263cdbbe530fe07a6c737ef096f9d56a16bdfd",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__20613988_1265419368",
+    "feature_file": "data/features/reichstag__20613988_1265419368.npz",
+    "raw_sha256": "e44ff8140640bb83e3b8a3764cbf4131575c80414af36ba40f8f844da6858f4a",
+    "feature_sha256": "879c468ce4a23cd44447185bfafee7862f35c6ce707158ba5e22919c874ef488",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__20982577_4977562846",
+    "feature_file": "data/features/reichstag__20982577_4977562846.npz",
+    "raw_sha256": "e620abfa49bfcaffdf1c87fe790920161047c3b447f8819a2788266361de17b0",
+    "feature_sha256": "787a5e1fd19a6ad51458cc5e2b799ff191cbf392439b47cff72c8cf8ebb69a55",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__34120311_5589470818",
+    "feature_file": "data/features/reichstag__34120311_5589470818.npz",
+    "raw_sha256": "0e800715221e790ba76d9d8ac92b02d3c9ff6fcd415aac529ccfb5f888c0e9d4",
+    "feature_sha256": "84c8019c54f34545c7d9189f44f07ac57ffc739e534f6552caed23ef12cafe19",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__34481400_9199849492",
+    "feature_file": "data/features/reichstag__34481400_9199849492.npz",
+    "raw_sha256": "0be8b904428e9baddb9e4bd1fb8ef789fd4feefb8cbaa07c50dd5ddfb7149058",
+    "feature_sha256": "ec6d2f0401df167c6bcb5553a7ec18122f8625a755369bde4fa4103c09aa70c3",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__34537245_34002183",
+    "feature_file": "data/features/reichstag__34537245_34002183.npz",
+    "raw_sha256": "fbd1db4bdb9031677538b325bcb2ed659d07b9349974d69a143041b6cbf9ee74",
+    "feature_sha256": "b8d0832a0d82eb52bb496eb3ef9f20aab4a82db2663980c9a7dd34323870a569",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__34959164_3067403556",
+    "feature_file": "data/features/reichstag__34959164_3067403556.npz",
+    "raw_sha256": "9db8ead7630a79a8340163f49418ef94b91724faa9fd17353d2841f058d493b8",
+    "feature_sha256": "521d1ff01d519dc5c2a6dab83d30b93fde7ef987d7214e9e55baa65fa355ad2e",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__35221995_8835396469",
+    "feature_file": "data/features/reichstag__35221995_8835396469.npz",
+    "raw_sha256": "cfce6c520a260bf32ce0e67d1cfa157224ba01e140270affdcc21a68c07a199e",
+    "feature_sha256": "32bbd3136c344b770d0d0bf30c1b3ed3e8642000512181e544ef6ccfc85fcde4",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__48542127_4157749181",
+    "feature_file": "data/features/reichstag__48542127_4157749181.npz",
+    "raw_sha256": "6cc6660ce798401e6fba6466e930da0c404812e81a3d2e8cf96c66aadee5e9c3",
+    "feature_sha256": "7f54daed99c2f2d7d347eececf2d6abfa045de33c50ecbafd6aec3958483ca20",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__48668943_3586566128",
+    "feature_file": "data/features/reichstag__48668943_3586566128.npz",
+    "raw_sha256": "382645687795197e34d760c9837132d6a04cc6e4cb04b4b4e7a77f20ad955a2d",
+    "feature_sha256": "9f4216f1c84e0119260188cea9c07c7788d76f86a7a977be4ffaccdda947af53",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__48716728_829974943",
+    "feature_file": "data/features/reichstag__48716728_829974943.npz",
+    "raw_sha256": "bb64f1a421e6bbb70b93e5b9000b1167e4e791801d31fb7f429f595fb01c9235",
+    "feature_sha256": "596993a8c79a42024da0e92b3e346e988c958d010f603f1da7a6b2cf2a2bbe32",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__48815289_2513792540",
+    "feature_file": "data/features/reichstag__48815289_2513792540.npz",
+    "raw_sha256": "67b7fa1ea749dd09cd8a0378ce0daa581b3e98afe1a90ce9373724dde6a6c65e",
+    "feature_sha256": "fb45ded08ffe54a5c777768fcb78282cc48356b278e67435493b0514c19a8564",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__48900330_6782044072",
+    "feature_file": "data/features/reichstag__48900330_6782044072.npz",
+    "raw_sha256": "6b0a12359416dbbda73d42eb16172da4678df26c2e37b01db6072e43e70de397",
+    "feature_sha256": "66a7b2eaa43267354fbedfc12f25e290266b5548b6a13abfd61bcbb4d078c5d6",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__48983853_5719892543",
+    "feature_file": "data/features/reichstag__48983853_5719892543.npz",
+    "raw_sha256": "c85f5687d3da5031e7cd2ec050fa73103ffc65b53ad526e8096361aba02000bc",
+    "feature_sha256": "b23e043825d22e8e171f96fb979eb020348d4c200be2bd8bb9222602d53bda62",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__49051226_8836027266",
+    "feature_file": "data/features/reichstag__49051226_8836027266.npz",
+    "raw_sha256": "72abb1a6f28655f0d1d66ba1dde16b303ff8b90cf134abbcc837cf9754e95036",
+    "feature_sha256": "85048c25ab5b9ceca76ac7ee28141982eeead3a7fd0939492bbbbc15c8d5f733",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__49501249_12793461434",
+    "feature_file": "data/features/reichstag__49501249_12793461434.npz",
+    "raw_sha256": "0d345fc526292ae514b86cc702d2c5004c9886f2816340949cec0c00a91d19bd",
+    "feature_sha256": "eb2e4dcb0e6028e4e67ac07bea1a7f07671ec2af047b3e1130e28580f8998343",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__62663981_6029901745",
+    "feature_file": "data/features/reichstag__62663981_6029901745.npz",
+    "raw_sha256": "282948330a4a5d958455c6f77b1a6d92febae0efce02bc0337ca441e14d75757",
+    "feature_sha256": "f273af293aed25614628c86445d226d9403c929ab52ead7b33e0f6f8e67837b7",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__62673079_4759250457",
+    "feature_file": "data/features/reichstag__62673079_4759250457.npz",
+    "raw_sha256": "1424f8cbccbfdcc1d6004d346539482ca1af9450376ab69c1d07522446955c67",
+    "feature_sha256": "fcda7a49da0d9e6e09e69ae71a8c6cd1f93f4d65d7d03fe0886c29104fa50a72",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__62810349_4295140640",
+    "feature_file": "data/features/reichstag__62810349_4295140640.npz",
+    "raw_sha256": "729b9f9a311e3203e64de12a2d6b2a0aaecb847e690fd40324696eef30aa2424",
+    "feature_sha256": "732b3ca35f61c1fd20fff09202dd14ac304d1b6a67806cef2ced81df203b0e98",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__63329391_7754963780",
+    "feature_file": "data/features/reichstag__63329391_7754963780.npz",
+    "raw_sha256": "4ca05700428a6a391070c1cac54ce351b732208487d7e27291f4d504bab03ca0",
+    "feature_sha256": "f78979b45cc95fe812778a991dbac6f4786ef415f0c635c984a08fbd17975bf6",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__63790741_1504116525",
+    "feature_file": "data/features/reichstag__63790741_1504116525.npz",
+    "raw_sha256": "f7e4069043cac430eaba9d2b42326349abca31bab781821aa5e8c1fa05419951",
+    "feature_sha256": "8c61be3c5cd998d4bbeb55c46be63de540ea4e6ba125cbab91c163df4fb06c3d",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__63812586_393800330",
+    "feature_file": "data/features/reichstag__63812586_393800330.npz",
+    "raw_sha256": "07236384939cab7fe779538d58cc0b12bbe22135a3a260a16406cf9609ebe56d",
+    "feature_sha256": "0a8906f8fb33aba0d732ba4c97f793318f4e361e44497f28e4f7d2ca3500dfbe",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__64127786_281241429",
+    "feature_file": "data/features/reichstag__64127786_281241429.npz",
+    "raw_sha256": "8645bf65fa3fb629b9c1aee0268c372c6fb2cf5022ea689230cae5f9263d5a90",
+    "feature_sha256": "52250d44a7444b1a6b6dc3bf9c11f7531c2444106e8c071ccab0e3cc591b7a8c",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__64271070_4602086309",
+    "feature_file": "data/features/reichstag__64271070_4602086309.npz",
+    "raw_sha256": "bcf32c37d732d9445392ef408ba66d3126b076cf8a0146cc52b311c3764ad0d3",
+    "feature_sha256": "40227a457ac253bf3d573eb5a4c769e5ce8e87f1bae5b7937543e0ead55406f0",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__64282931_8298463790",
+    "feature_file": "data/features/reichstag__64282931_8298463790.npz",
+    "raw_sha256": "83d13db3b1026c828f88c18b825f2d30e7951dadead93a832ed9a7e93b992e9e",
+    "feature_sha256": "b8ebc0a8d624e5e5760f5fc4fd26ab55152471de2f65a85d8db1f889e2dde7c6",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__76958303_5507621260",
+    "feature_file": "data/features/reichstag__76958303_5507621260.npz",
+    "raw_sha256": "480f7aa4136f461aa5f852d6ea3d70c5e6e1a505a4bbf64ea9672a26c99ef3d9",
+    "feature_sha256": "82d008f5da10511a27aefad95227927ee3cdcc60c590718c951f02aafd054ef4",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__77023786_7168337563",
+    "feature_file": "data/features/reichstag__77023786_7168337563.npz",
+    "raw_sha256": "e9863c80ba622daabc07f603dd0cf0dd7473fbb4f5337d902a6c0305be6c2f0d",
+    "feature_sha256": "424139df44a1ec1bed2382af1d99c079fddcfedd7e9ebfa2d7506ec5cb739fb2",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__77122925_1063274053",
+    "feature_file": "data/features/reichstag__77122925_1063274053.npz",
+    "raw_sha256": "40ec58063d83866072692ec375f85c6896bab90632caa6da7250289ace8fe5d1",
+    "feature_sha256": "e8836925a4c2b8a9dd098ae132a625ccd5ca0735fecf8d4c87a138422d6ff571",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__77214581_8512429399",
+    "feature_file": "data/features/reichstag__77214581_8512429399.npz",
+    "raw_sha256": "bd5e334f3fe6046ee30341090fe1a293cf65bcd60fedb7feeddf959edc05be3b",
+    "feature_sha256": "7071580501ee5eede9eb41d45b98d4b8aa78974842556189ff25ae30c4ca3c8b",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__77349640_2188160842",
+    "feature_file": "data/features/reichstag__77349640_2188160842.npz",
+    "raw_sha256": "f87c995526053deefb464bf8c1da770fd27a28f9af7106281ff6da7ed844014c",
+    "feature_sha256": "9900719d623451e9c143b4225500921d431b73bc69d3ed5832a4efa088368b7d",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__77361791_2035867493",
+    "feature_file": "data/features/reichstag__77361791_2035867493.npz",
+    "raw_sha256": "c76d135cd7a59586da4e69d3b12790848e4ea2f6b09101d5c50b4efc7b076180",
+    "feature_sha256": "041e61a3300f7a7adad463c19544dd791f6e2626be63106edf10482e7fc8cff6",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__77487845_5932034347",
+    "feature_file": "data/features/reichstag__77487845_5932034347.npz",
+    "raw_sha256": "5f541866dc4167a2c628ae3a396d50eb01a35f5217b9b98fe186e63365f1b4ee",
+    "feature_sha256": "dc81b3f82a30b2b474788ccb03ff56076391bb543d7eb6fba9d147f968f6ac91",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__77792600_3686854267",
+    "feature_file": "data/features/reichstag__77792600_3686854267.npz",
+    "raw_sha256": "75d209da8b801a4209ba0a69fefde67056936096031a26d5fc27531d8d9f72fa",
+    "feature_sha256": "d34c5bc4b323d57e6976f7580020da63689a23e939917b7e7301ea619459ced6",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__77902859_6141520050",
+    "feature_file": "data/features/reichstag__77902859_6141520050.npz",
+    "raw_sha256": "46e373a690e0af14a32a91ec86251d9b75d322ee6d53720bc987f2f1db81d768",
+    "feature_sha256": "24d819d6a3272aeb078d3fdd506219c97983d2895fddda31e5e0ba8526fa7f3a",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__78040542_6368040213",
+    "feature_file": "data/features/reichstag__78040542_6368040213.npz",
+    "raw_sha256": "93176c128c11d7ec428e709a29ed1e052785f3a50221c18bee98fce400608f61",
+    "feature_sha256": "73fb93115be68e3672dfacb597b284fbaeef1b449d78556b0ff3c95f508004b9",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__78043438_3428167710",
+    "feature_file": "data/features/reichstag__78043438_3428167710.npz",
+    "raw_sha256": "77c44914f037214bf35ad8465cf91fbdb4c47592ea91a8a2fc5f5cc67eff8005",
+    "feature_sha256": "4b8dd51bd88dcd38c04669025a940dde5693bdbf71e9f322ebdd571841770d53",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__91549947_3428166276",
+    "feature_file": "data/features/reichstag__91549947_3428166276.npz",
+    "raw_sha256": "a390a31fbcdd85f31c48f3a5dbd57b77fea34fac94c1bf04ef8cfda7b39787ea",
+    "feature_sha256": "92e3ed90749b3d5b0023527b6a59a274174865bef86193e8e6be45ed21272513",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__91629190_2705184160",
+    "feature_file": "data/features/reichstag__91629190_2705184160.npz",
+    "raw_sha256": "dde7b3bad8c04545c627ad957e685da486824d1cc0cb3f3e39a3fef04b0244af",
+    "feature_sha256": "a6ac86dde2f5a54b29634b2fc84d56bba41cc14a64eac755d4f468ae5315b728",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__91831337_388207037",
+    "feature_file": "data/features/reichstag__91831337_388207037.npz",
+    "raw_sha256": "c266e238e1c03aaeaa7b044b8d163bf8442a8fcfeb87ada40969d95cd6dcdf5a",
+    "feature_sha256": "7e1d7643df55a0b6b905e2658f6621d9a6aaaf2e17c8e78efd257db5c5c140d5",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__91840440_9426147613",
+    "feature_file": "data/features/reichstag__91840440_9426147613.npz",
+    "raw_sha256": "e04607f40eb802ef294f9dbd116364baa5376709d31fc872b864720165f64569",
+    "feature_sha256": "6c44df7dff62ffa29b8fdbc3b436bd1e8f3b4a1a82255b1b1742addb3f141181",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__92102978_5376734902",
+    "feature_file": "data/features/reichstag__92102978_5376734902.npz",
+    "raw_sha256": "3e755c2e44c04f7f09842670bf0b644a87c475829ec200919d5695ef4778ff47",
+    "feature_sha256": "1980734c23cfa27e3536e02307b93126a960182430c25699429d0fb6b18e9b34",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__92241023_5405455015",
+    "feature_file": "data/features/reichstag__92241023_5405455015.npz",
+    "raw_sha256": "f874c696567f773a70043be0789b071a6be0478dcdae9804cdee8ee498fc4976",
+    "feature_sha256": "1fd65d27881e0da88823c8ab89ab59f880a17ca728ff5a10e29a36031e23dfb5",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__92414106_7915968882",
+    "feature_file": "data/features/reichstag__92414106_7915968882.npz",
+    "raw_sha256": "710513698b7cb94f9b32262fcd79f17b97cc0ef328004955882c971a8555bafa",
+    "feature_sha256": "ef6c76a73b77ffc6f9284621a54b9e1b2d81ccfbf4f324191f4dd51402126514",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "reichstag__92753909_16247242",
+    "feature_file": "data/features/reichstag__92753909_16247242.npz",
+    "raw_sha256": "1a874fc5ffc705c8f6e542edf17364ff571d18d2676b7b4a4da185cab5b29399",
+    "feature_sha256": "fcb1798b6fec30bf677375f5904cfdde278294a6372c7cafe9c3aa78df625e2a",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__02085496_6952371977",
+    "feature_file": "data/features/sacre_coeur__02085496_6952371977.npz",
+    "raw_sha256": "8eaa0be84ce6a9e126f06811726683e17a7a9c9fe880c99fc2006fbb40bd65b9",
+    "feature_sha256": "f8dda6c615d8943052a009a319ce78fe6c553b449deec950e0c21ef22d8c56b7",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__02957488_2184292184",
+    "feature_file": "data/features/sacre_coeur__02957488_2184292184.npz",
+    "raw_sha256": "2e3f16c4244105e86a393671806cfbafe01f0e2ed2c54377bf33c92bfac74d9e",
+    "feature_sha256": "a8b044d9d581b141e9d761f8e763d19a392257a5ca44038c5b80169ee9345177",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__03903474_1471484089",
+    "feature_file": "data/features/sacre_coeur__03903474_1471484089.npz",
+    "raw_sha256": "70969e7b24bbc8fe8de0a114d245ab9322df2bf10cd8533cc0d3ec6ec5f59c15",
+    "feature_sha256": "8ef0959c5c340724782eef997b5b989bb9e26e7512c36ddd8dbe06ce0915db5e",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__06083741_6775741943",
+    "feature_file": "data/features/sacre_coeur__06083741_6775741943.npz",
+    "raw_sha256": "5cc7cf0799da9f4463da7c942c35756fa8848564ea6b7249760d5e6ae03c76e2",
+    "feature_sha256": "3a156b7af01c8c45a845f5163089996a3bdb7adea15398ba420009ee6012af64",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__10372335_3056167102",
+    "feature_file": "data/features/sacre_coeur__10372335_3056167102.npz",
+    "raw_sha256": "41f90a0af898cb431c7c928f68dcd58e65abb70cd0f129d324d0e12d94a5d7c9",
+    "feature_sha256": "cf468bd95b90583c9312390387974a85063275452e8a8489921a5258457fd6d8",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__10980851_159911107",
+    "feature_file": "data/features/sacre_coeur__10980851_159911107.npz",
+    "raw_sha256": "36eea759b77f4c44340702597c1ee5c3109677c5447173438bc7ed16f891a50b",
+    "feature_sha256": "b4096516706da5607de8f5c2707fc881b8795abd1b893d5d9659845cf53bcda7",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__17295357_9106075285",
+    "feature_file": "data/features/sacre_coeur__17295357_9106075285.npz",
+    "raw_sha256": "54dff1885bf44b5c0e0c0ce702220832e99e5b30f38462d1ef5b9d4a0d794f98",
+    "feature_sha256": "421c86f4365fcaa1e8fd373da036fef7b126427d6ced8bc6949fba5f1465ae36",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__18698491_4586522698",
+    "feature_file": "data/features/sacre_coeur__18698491_4586522698.npz",
+    "raw_sha256": "57c51fd678a2d890b37f2df6c9939d6857c27452673b4b2e513ff7b505b838e4",
+    "feature_sha256": "0148fee8f50e34ffafe8bcfd82356eb47b84b7f4c01275a84753b22ed5c648b2",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__20559588_6565810191",
+    "feature_file": "data/features/sacre_coeur__20559588_6565810191.npz",
+    "raw_sha256": "cd90710e3aaccaf21b899f2ee7b563bb79e519494525015bebbe40f7e9fec398",
+    "feature_sha256": "ce117092594e361902c2fffc8f2a5c8c57c9a991e263e56f7551038ab742ecfd",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__21746238_6963652171",
+    "feature_file": "data/features/sacre_coeur__21746238_6963652171.npz",
+    "raw_sha256": "d43488d244b3e2b4549bc174cbcd27c7ab1584f3eabcc6f71f6e3b5b65801c75",
+    "feature_sha256": "c83c886ef5fd9f9f92bf3376cbedebd20372ec0ae30fcb26b8d172241f10a2b9",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__24292909_11972893303",
+    "feature_file": "data/features/sacre_coeur__24292909_11972893303.npz",
+    "raw_sha256": "db73383167f1c5fb4ab4f4bffc6e4a56524752e73240d4e12f2bdd0e5dc82bb5",
+    "feature_sha256": "251e3390649da5e48098c8c0e338c2c290058a6066d0c93cbd9a2c7c4cbf9793",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__29316928_4862042124",
+    "feature_file": "data/features/sacre_coeur__29316928_4862042124.npz",
+    "raw_sha256": "15c32642e037bc63623f9d0c462e623b2f7dc98d1af08e5eb58008b0c00a3907",
+    "feature_sha256": "facc3b5a33f315846a294d7010580f90445cbd06ca6954ccaf05a947cd0fb6de",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__31068391_3498955714",
+    "feature_file": "data/features/sacre_coeur__31068391_3498955714.npz",
+    "raw_sha256": "fdbc47af503e1dc5b2018bf6dd626f3448f2e6d5d9c029458b3b7a029ab90cf2",
+    "feature_sha256": "a70772606511e32ad019d3c86c5d87edb9703473b29dedfc9e56464b44a1d797",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__31938889_10141160664",
+    "feature_file": "data/features/sacre_coeur__31938889_10141160664.npz",
+    "raw_sha256": "8101584aecec21849ded571b13779c51314b8a931fd2bd05b918a6ee6afa2bfe",
+    "feature_sha256": "d13b6c55f3451bccb15577de4416ab6f5a98571084e9373c1b8bb488bd0d613d",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__35719192_2298527061",
+    "feature_file": "data/features/sacre_coeur__35719192_2298527061.npz",
+    "raw_sha256": "14678b4906801dbd1b14c38dd8c4240f32de198e77b61c0c980fb0f023713727",
+    "feature_sha256": "0fd20448724538a40da41bbff4645793a1fc8c09e76c3b4fb5ca2aa737dccd12",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__36251322_181460308",
+    "feature_file": "data/features/sacre_coeur__36251322_181460308.npz",
+    "raw_sha256": "e3ad66e202f8534f704b92f20765e5e7ffe81cb4fe61d37d5307759f8ef7e0d6",
+    "feature_sha256": "9f70425fc8df006601ca7beb9f8da3ceb2b099e6b2e169638ce624388d72cb05",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__36444123_11342374496",
+    "feature_file": "data/features/sacre_coeur__36444123_11342374496.npz",
+    "raw_sha256": "0be2af08fe440221664e0401bebe606f611498875c8e39d2dee05786a039ca1a",
+    "feature_sha256": "8197598c84ed6426db12e49915e724903955c39b684e7d886eb1ccaa8ccc97ad",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__36940211_2500226864",
+    "feature_file": "data/features/sacre_coeur__36940211_2500226864.npz",
+    "raw_sha256": "1cce0a263cbf746f2941697d9840bb3f29db7554110010b8784fbfcf9fc51bdd",
+    "feature_sha256": "fcf5eb66c78858fc51b20e160bcdfe6a6455a788f5586e2532010ac5ab081355",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__38552135_2122457546",
+    "feature_file": "data/features/sacre_coeur__38552135_2122457546.npz",
+    "raw_sha256": "3b683ac48abadf3ac4bc2ea98d9ddf50a03199473b857dbd56e1ab428324c847",
+    "feature_sha256": "3bbdfa75f809509459e12af1c6b2466ac2af3239c2480fe82fceb756dcb0a9fc",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__39585572_5151898468",
+    "feature_file": "data/features/sacre_coeur__39585572_5151898468.npz",
+    "raw_sha256": "9d6b4deeaa575a491c6f5d25be78a1706788c564c7a3af44d10cb8240baca709",
+    "feature_sha256": "f46c9d5511fcbbbceb45b044887cf6f3afbb946de7653c4971132960e66afea5",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__41814686_978754656",
+    "feature_file": "data/features/sacre_coeur__41814686_978754656.npz",
+    "raw_sha256": "4837190a8350fe8cd0afeab2416120958d42fbceff0ec71f3095aa003443b4ed",
+    "feature_sha256": "4c7b57a28af0f70845a2936ff383fd82591d12c074a4d7ae048251fabdb78b1b",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__43274786_5333458956",
+    "feature_file": "data/features/sacre_coeur__43274786_5333458956.npz",
+    "raw_sha256": "3da6aa131e2367187d058873755f44f05f59f02bbde5727fb5fbd4604a07f06a",
+    "feature_sha256": "c18435c28fae2bfac35a83ef70550ec801a1549eed7fcd718a2842b1f1594a36",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__43644606_8225847170",
+    "feature_file": "data/features/sacre_coeur__43644606_8225847170.npz",
+    "raw_sha256": "83f656b6fecd9e07fb26ac736776d4119c8218037ba0273975e566d38bd818a2",
+    "feature_sha256": "2baff86a61b52cd13d4440737c2e5398bb418500329fb28f18668889ef82a2bd",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__44120379_8371960244",
+    "feature_file": "data/features/sacre_coeur__44120379_8371960244.npz",
+    "raw_sha256": "fc7bbe1e4b47eeebf986e658d44704dbcce902a3af0d4853ef2e540c95a77659",
+    "feature_sha256": "1ae6d00d7a3d0300f74ab5a30072d9fe4eba46f36cfa29434ffd67177f0d1af5",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__47698078_3766965066",
+    "feature_file": "data/features/sacre_coeur__47698078_3766965066.npz",
+    "raw_sha256": "e15d5445d5b28783c542fe87c8078405a9501121127bae659ca422c4287f051b",
+    "feature_sha256": "b6e163037fad52c4447b235d82b7bc268abdad38cd8fb562bc0c3c099e0ab79b",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__49118808_3956125368",
+    "feature_file": "data/features/sacre_coeur__49118808_3956125368.npz",
+    "raw_sha256": "e03a83ba55cf3a52fba13ab9c35c765d0a5841750745879c8d05aa5f0c1f848f",
+    "feature_sha256": "5b2ea04bebf7514a48b31acf705823939db6b2d7df18096ca6293988f5608d68",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__50567962_6045994327",
+    "feature_file": "data/features/sacre_coeur__50567962_6045994327.npz",
+    "raw_sha256": "cd1d2fa338e0e54ed9dd51534c5c86fcb3489110452f75dd2fd9d2c5a9932e5e",
+    "feature_sha256": "095ac9f7fc8f14bd4cfd98baf359ca154ffe792ceded0b4e598a61abec2fe71d",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__51091044_3486849416",
+    "feature_file": "data/features/sacre_coeur__51091044_3486849416.npz",
+    "raw_sha256": "fe4d46cb3feab25b4d184dca745921d7de7dfd18a0f3343660d8d3de07a0c054",
+    "feature_sha256": "40bada0df94ce75aaf0fa636fbd7bea9bcc0ce4d332ca3534c565a0ea1c704c9",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__55597679_2718818848",
+    "feature_file": "data/features/sacre_coeur__55597679_2718818848.npz",
+    "raw_sha256": "40f52a8064f79301e1ba862aff437ba8b7597883e2cce4805a056808b7311ea5",
+    "feature_sha256": "49e8a4d4ca6298282ac0c8e3fbb07af9dd69c98712cf99ba1c91a1f6dc903f22",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__57605706_3978951760",
+    "feature_file": "data/features/sacre_coeur__57605706_3978951760.npz",
+    "raw_sha256": "619400ddcec501510b7cebf1c44db9bb93324c48bf206bf82ac73f881ad34994",
+    "feature_sha256": "2f99d03f266e787f40c6fd3b18cb4e13f727e2df0fc60606cf6a56cfd516f235",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__58207157_8155269003",
+    "feature_file": "data/features/sacre_coeur__58207157_8155269003.npz",
+    "raw_sha256": "f3471ee692fee8bf3937cbef4eefee15294bfdd1abeaef9ee660d17c4c5bca43",
+    "feature_sha256": "fe540ae109549f8c0321034bfa5cc282921da4938eb513792759deb49ff2defd",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__59914221_4605768617",
+    "feature_file": "data/features/sacre_coeur__59914221_4605768617.npz",
+    "raw_sha256": "459f3c4cfcb9d242263da8441b9a25a62e62c1c63e13e7c4a434766fd0d5e5bf",
+    "feature_sha256": "ed0f7454826c41fc4a87dd3b41455d00f5b912a46f8c8752bc2bcf4ec61d1e02",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__60584745_2207571072",
+    "feature_file": "data/features/sacre_coeur__60584745_2207571072.npz",
+    "raw_sha256": "186e6b8a426403e56a608429f7f63d5a56d32a895487f3da7cb9ceaff97f563f",
+    "feature_sha256": "998193ae2b184c42aa3aa8d359566ee4db50f8eda87e21314fe8e6e2f4612b22",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__61311510_9540677856",
+    "feature_file": "data/features/sacre_coeur__61311510_9540677856.npz",
+    "raw_sha256": "a3e660f01e8d67e7a876c77903ac250e363686609da1ebac932f1b7a6f7a70c8",
+    "feature_sha256": "685cd9c8c03fc12275015266eefe3e92645ee20a770ca64f14c0cbc4b8da1a0b",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__61702125_8353062682",
+    "feature_file": "data/features/sacre_coeur__61702125_8353062682.npz",
+    "raw_sha256": "3d59d74ccd6beab79b06a4b01a342910be1192ed6d722cfcea4ea77cf35bc678",
+    "feature_sha256": "f0ea661f798243bd90ce1ead03f5959c3ba105a4b42571d46e8999685593b8cf",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__63858075_3812078922",
+    "feature_file": "data/features/sacre_coeur__63858075_3812078922.npz",
+    "raw_sha256": "188ad238a4f5b51338941ac4f6e4a40ee9fe491c404e2a34b9c4255a8e5e4be8",
+    "feature_sha256": "44f11a1dcf005446586a1a9465874b10671484d4ef51f2f65a617c2682f65cd8",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__64966234_8900198268",
+    "feature_file": "data/features/sacre_coeur__64966234_8900198268.npz",
+    "raw_sha256": "7e794403390e6b6b0e92dc2a1ea47c4a82346b5d52178a4fa23ffd7d62c368e2",
+    "feature_sha256": "232c3cfb2d0cadab314fa150795c4b6e514f3e80d38648610c69a077b9f20081",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__66926938_4371324505",
+    "feature_file": "data/features/sacre_coeur__66926938_4371324505.npz",
+    "raw_sha256": "2e90255bc2a0f3e948d70cf5c429f7a876869a33057e05443beaf49ec7c23f27",
+    "feature_sha256": "7480f2b74a17155a8439f7b8c2786bf57f355675e5f9c714bdde4d38eeba8d99",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__66950305_12204207406",
+    "feature_file": "data/features/sacre_coeur__66950305_12204207406.npz",
+    "raw_sha256": "e37258f3c6cad8d3648d0893bd8f968f88f413638424f7fc2772de7b68374769",
+    "feature_sha256": "510dc048361ded4d09df2779bc5884dfa412d3477ed3f7418bd7782550f12087",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__67090050_2810319680",
+    "feature_file": "data/features/sacre_coeur__67090050_2810319680.npz",
+    "raw_sha256": "39623729a31466ee2dfd98c0a77271da34e0e6b95ff32f57c1424d2d2bb94f86",
+    "feature_sha256": "47789a9dfc0edfee7297f11d9d485732967e471dad5bbee6e6ee2f459a181225",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__67741421_496100843",
+    "feature_file": "data/features/sacre_coeur__67741421_496100843.npz",
+    "raw_sha256": "40db0423ec7f1d1ab7630b771e764204d84217b975761e340088d4747b3e6248",
+    "feature_sha256": "396b83ff183f5c85ca4abd8e290a93d22f6b68f073f86c5172c1e17e437e24d6",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__67770719_8270986474",
+    "feature_file": "data/features/sacre_coeur__67770719_8270986474.npz",
+    "raw_sha256": "e88e75514be62f7f70ff088cd27a26767224be8f3fcab899a79b934652a29830",
+    "feature_sha256": "f7d504f1dcc493feebc737df751be48c3585ca8765a885ef07c22c0746c9f454",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__68541133_442050280",
+    "feature_file": "data/features/sacre_coeur__68541133_442050280.npz",
+    "raw_sha256": "07d03beb74e37b543c88203639313408434687f2a463e686175b73c918456e61",
+    "feature_sha256": "0e49b28ea15b3630488ae2c649ac8c4e7c3c486dba7df0dae74354a1ab1bee85",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__73324956_7004414541",
+    "feature_file": "data/features/sacre_coeur__73324956_7004414541.npz",
+    "raw_sha256": "d419201138a24c888f53f6f9abf12bde19c3a51100abd433cef57c0927ca4b01",
+    "feature_sha256": "0f385a36f6a910157df2f77257d0bf4c278a771d2d02c657f9d3a69534ba1141",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__73447273_415773485",
+    "feature_file": "data/features/sacre_coeur__73447273_415773485.npz",
+    "raw_sha256": "19792b16849eeaf9cf97b589639bbb2b798b3129acaf5c99ec32127a8c177c36",
+    "feature_sha256": "7e3d0d1d5cac26b6c618aa1f666e3919aa0fe5a8c5e0c7d0f326050155cb83eb",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__74182138_8276852729",
+    "feature_file": "data/features/sacre_coeur__74182138_8276852729.npz",
+    "raw_sha256": "f9270835a848c34a4427f8e9fcf4f0ff12791be9086e41218508117266c6a70d",
+    "feature_sha256": "40986dd0fbd62d434dca558049c6b5c26114c261822b22eb7e26bce312cfa91e",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__75519914_2079302390",
+    "feature_file": "data/features/sacre_coeur__75519914_2079302390.npz",
+    "raw_sha256": "524fca05e14540be72d2fd21d44f3070933e2a3430b6fa05b799017f17369fa6",
+    "feature_sha256": "8f96a06050bb9d979c96cabfae21b8e0b97dbac82b7fc392d6180791405d0f78",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__75588968_8560140410",
+    "feature_file": "data/features/sacre_coeur__75588968_8560140410.npz",
+    "raw_sha256": "1b6a97154ab934f8d01fc047e75be76c1fb7f607270032874351e6a735f8545b",
+    "feature_sha256": "84f950c088044d16cd62580d8be42035925400f34abc28f325fcc503e4079e36",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__77653698_4129853031",
+    "feature_file": "data/features/sacre_coeur__77653698_4129853031.npz",
+    "raw_sha256": "9b181ced6925c1306e2b155491dafbf11b2c05c545f04410e42421491b485317",
+    "feature_sha256": "fa2fa74d362a179c17c117eb6ce8da1222264e432ac13fee18c77e33119601d9",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__81282261_3885204620",
+    "feature_file": "data/features/sacre_coeur__81282261_3885204620.npz",
+    "raw_sha256": "15ab68b325e1a615f6d51980446b5ad81019ac42cbf3f94f9bede354e0365289",
+    "feature_sha256": "a9fe9f98afceb600de99cf3f24ed2894d11c758427afceb047c84cdb326d6a31",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__82946251_4121478019",
+    "feature_file": "data/features/sacre_coeur__82946251_4121478019.npz",
+    "raw_sha256": "241bbf0b5641eb5d1e38e965e50d6c719b7ea8e989c47d317b34eea2e1a12ccb",
+    "feature_sha256": "a391c4db14049aba06d3e6a3a139555e19926d859145f0d297bca83f8ddd1746",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__87446292_3971192822",
+    "feature_file": "data/features/sacre_coeur__87446292_3971192822.npz",
+    "raw_sha256": "cb8b0736421e129ef532d62941da2b6c1d461bc015e0fcbb8bd380ff171dc3d0",
+    "feature_sha256": "0be9b3c05f54a47bfc0e0df5728ce96dde81d353ee59760c9f383bf8235ed69d",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__88074069_5867013385",
+    "feature_file": "data/features/sacre_coeur__88074069_5867013385.npz",
+    "raw_sha256": "f16e5dd8b5e40f2e265d0ec154660f3577729f2598c10404e147fb77ac2cbb92",
+    "feature_sha256": "9c7709b185c52b6cbf9826155945aee337f6772538ccf7c497d35435cf4ef8f2",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__93341989_396310999",
+    "feature_file": "data/features/sacre_coeur__93341989_396310999.npz",
+    "raw_sha256": "2932ea734fb26d5417aba1b1891760299ddf16facfd6a76a3712a7f11652e1f6",
+    "feature_sha256": "df34dbb4e6c92241b1619307ae08139d666d50d78ec82adeb9f75e19ca508110",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__93755222_3159769379",
+    "feature_file": "data/features/sacre_coeur__93755222_3159769379.npz",
+    "raw_sha256": "19bc2d36948a940b869bb3ba94ce8a27d5a6b0d3885991fc5723b72abb585aef",
+    "feature_sha256": "a66d10ecc872a2c2faa7d28049628bf67fe179a5bd60b711450df598e248e935",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__95167672_2639854316",
+    "feature_file": "data/features/sacre_coeur__95167672_2639854316.npz",
+    "raw_sha256": "b46791e17779aad478fc92c5a06954395df91db3fec7b1c1fc8b97f365180085",
+    "feature_sha256": "fbba9c7fa75c78897941423842e2d96efc91f725f19f751281e7de7fc41f7b58",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__96202520_5911138576",
+    "feature_file": "data/features/sacre_coeur__96202520_5911138576.npz",
+    "raw_sha256": "9dbfea461c149b216281ccbf63bdeb6a50af746fbd5a9a9ae4dad81d9c8d4a30",
+    "feature_sha256": "037e1c010e4c4d7cfa1f722a42d4d3f2ca722e4acc8772695194a2431e5caddc",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__96399538_6003485006",
+    "feature_file": "data/features/sacre_coeur__96399538_6003485006.npz",
+    "raw_sha256": "55c405224fdd2e65a31d74a31e2e6a8a8b2db3efa2401d6368548d8cd67443bf",
+    "feature_sha256": "8a2db60997a91e529a51d0da42586c4c9c0fa8dac5e4e1cc00333425089fc18a",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__96707142_3538929646",
+    "feature_file": "data/features/sacre_coeur__96707142_3538929646.npz",
+    "raw_sha256": "fccb185da3f5bd4ef80d16ade76ad0a37510ffa88b80d08e50c88be4fc753e2f",
+    "feature_sha256": "dcbedb32caafb9e9fbdebd35c7c2c2b66b91b5b8dd0420c68acc90dc858ca2cc",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__98003320_12106601884",
+    "feature_file": "data/features/sacre_coeur__98003320_12106601884.npz",
+    "raw_sha256": "e20b1c51636edd67399ec80326b8fcc97c98a6e312040c1c378e659dea354f57",
+    "feature_sha256": "cbf2ef93afed72cdc7eb424ddd0667f3a03568810ea3f5a07a91056265a4b2f4",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "sacre_coeur__98281727_3845840334",
+    "feature_file": "data/features/sacre_coeur__98281727_3845840334.npz",
+    "raw_sha256": "c5e08ad1a207e070785b950dff70da4ee8d0808cc6fca0d993e6aa40335829ba",
+    "feature_sha256": "b29833cf3074d226e7becb478b88b63b38c629062f1217e8c303ae67104ce1d9",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__00977754_11239843025",
+    "feature_file": "data/features/st_peters_square__00977754_11239843025.npz",
+    "raw_sha256": "1f1232924bb979652ad5c534b4cd360dc6809442081211ef3da0c80677f7fece",
+    "feature_sha256": "e14daaac3059d8fecf9aaa1b6a7ec5c49d7dc7e1dcb2df559f06049f6973fb25",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__02169954_2265503206",
+    "feature_file": "data/features/st_peters_square__02169954_2265503206.npz",
+    "raw_sha256": "c7d0ad6299443e523d626297b64c174fa3d82563a6ba351859f90d1143e1ef0a",
+    "feature_sha256": "79409a4dae2368abf1169e71bef15646ba0c6e133bef8a573fb6a957d2ff4c09",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__05050551_9555711650",
+    "feature_file": "data/features/st_peters_square__05050551_9555711650.npz",
+    "raw_sha256": "f2af44a7da8b2c9d8c442f1187ac2df3b73b55f42c6f7ddc947a74341d829002",
+    "feature_sha256": "037fedd9d5d4a4aee7f0da9ee1f236286307be75bcae12d11ff360abbb775470",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__05181633_8308162032",
+    "feature_file": "data/features/st_peters_square__05181633_8308162032.npz",
+    "raw_sha256": "eda2fc60184e75382764ae607dba15eb4eb9e6adc8c04269b9303bb10a98f2b9",
+    "feature_sha256": "3d677611e6d7744610c3587db7cf96f8d5444f05c48c4277a49936617dbb87c7",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__05523130_13110258904",
+    "feature_file": "data/features/st_peters_square__05523130_13110258904.npz",
+    "raw_sha256": "e1c98c69a8bb96de906535eb8976298bc903225f1597e60c790e6900b50edf99",
+    "feature_sha256": "d56407cf5e04f9affb672f3745ce633d32185953d02abce0c1a49738bac1f212",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__06795103_258881711",
+    "feature_file": "data/features/st_peters_square__06795103_258881711.npz",
+    "raw_sha256": "c4358f490f96b933f27d7ef32e79df9253a441ceb838aa6283ff6f5c37b0bfca",
+    "feature_sha256": "f0551d9b61e2b5c5cec0af9395c90af41c63cfdaa7d995dc07a22751ac83b4e5",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__07774267_7121256245",
+    "feature_file": "data/features/st_peters_square__07774267_7121256245.npz",
+    "raw_sha256": "088175de57c8301ed15fe2f770524564cd15bc15e54fa2f03af5baed4692131d",
+    "feature_sha256": "a76638154c10b219ccc6ef9b101804b1c2e334c82114d4537f2463d4ec993ac8",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__07810077_2080684038",
+    "feature_file": "data/features/st_peters_square__07810077_2080684038.npz",
+    "raw_sha256": "1bceea8fbbd462f1306c9e1c35c956f5cdeff359e51285061114dbf1c01db28f",
+    "feature_sha256": "c7dc16ff57b478cd5dc323bacd3cf67930f367431ce49b922eb972371a630d8b",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__15367894_6305564805",
+    "feature_file": "data/features/st_peters_square__15367894_6305564805.npz",
+    "raw_sha256": "35f1083be0336b5aee111806b4cd6d506e1d2eaa9d7e50100776ffcdca80814f",
+    "feature_sha256": "06e8de880b80c5f4be172950481f5c14929894359fed8a0fdd14210a12b3b665",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__17068046_6824644790",
+    "feature_file": "data/features/st_peters_square__17068046_6824644790.npz",
+    "raw_sha256": "1c506350300e926b05750e7b00a0782d52f64d7fbfba99a0eef6f5b0d8c50a83",
+    "feature_sha256": "b5d14e10290c5bd3f7a654505ce21c01234f48c366c08e706dc410dc3b450455",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__17210850_4528374353",
+    "feature_file": "data/features/st_peters_square__17210850_4528374353.npz",
+    "raw_sha256": "db5fef93377028b1a4d33c3fc91475d5c8659aaf6a7c20ccc0442d3cf476a0b7",
+    "feature_sha256": "c60f762f6de3e0b3203f9ca85a86c3f43f6c1680adc5c1063d0e33c3b59d9a92",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__20985565_5195193931",
+    "feature_file": "data/features/st_peters_square__20985565_5195193931.npz",
+    "raw_sha256": "86f7aa8ea802217c109714d7cdde7643dc76bb82576717b1c6d9cf7ae0566f71",
+    "feature_sha256": "931bb3cae1ef256a2d952b24e6f22c8f14f4852953c1520dcbc73a29a6694d2e",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__20995128_11239961195",
+    "feature_file": "data/features/st_peters_square__20995128_11239961195.npz",
+    "raw_sha256": "055b9eaccd5a47d7316af98d160efa2dd43302173b134f5291bc2ad09665d725",
+    "feature_sha256": "5e8dd601104e4de738b5163f36a5d439b34f4d146916dae778f1e5fd1226e3ea",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__23550985_4365340028",
+    "feature_file": "data/features/st_peters_square__23550985_4365340028.npz",
+    "raw_sha256": "b55455a0e4194ca34244a178d6a495080ec14d7f2901c64994d9e772780af12d",
+    "feature_sha256": "717d440618a247de15855f9fe4ca79b1c8d36ecbcfa1598b4f993de8c87bb276",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__24813121_4620303914",
+    "feature_file": "data/features/st_peters_square__24813121_4620303914.npz",
+    "raw_sha256": "2a85a193a6825c50b4126bc7a791f8e068746f71cd2f4d129dc91b61dd39a8e7",
+    "feature_sha256": "c02039375696a12e1da89d79b52f509768e7b9dee167480ae2b1441938136703",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__25545235_8933039358",
+    "feature_file": "data/features/st_peters_square__25545235_8933039358.npz",
+    "raw_sha256": "c7539e2cfccaf0d5f2dbc560c5209dca8027a49eecd0fae2b8345bc02d6f4ff6",
+    "feature_sha256": "1fd166ecd28585671bfe78a68eccd5fcff7a1e1d46eff0245be3db30f93a856e",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__26080194_7495281",
+    "feature_file": "data/features/st_peters_square__26080194_7495281.npz",
+    "raw_sha256": "e3d59166f370d5312119f80a032391d352f9924b5468b0a084048302aef48baa",
+    "feature_sha256": "e4781824f5eea9545d46ad8638ddb034631be88f25b5893a3d4a742e2e980927",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__26480231_4389105323",
+    "feature_file": "data/features/st_peters_square__26480231_4389105323.npz",
+    "raw_sha256": "e17c84ad2e42338b94c6efc9b91586ad32d8ed5f40f08902415113657b5aaf14",
+    "feature_sha256": "0ba8c86765f87efa58e242637564b8b60de98b3f5592c7254ce3e1d03eeb8623",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__26750786_2522424717",
+    "feature_file": "data/features/st_peters_square__26750786_2522424717.npz",
+    "raw_sha256": "7172b1cf509e752211f97bd930fc1b0d1a198fb060ba871e74e6993f96fa30f5",
+    "feature_sha256": "4ddfd3d1444083c19b13774f7b1a686ef049d7dd548bfb950276e26d73ec5d4e",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__29885331_2716638450",
+    "feature_file": "data/features/st_peters_square__29885331_2716638450.npz",
+    "raw_sha256": "c79a139f781724cb9faa593301ab6f5a2501a72cd4da6ca0bff0e3385243572d",
+    "feature_sha256": "27f8f7c23e85b9088a81298e838e731d5135f80faabc51f7fef9fb1d5a453990",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__30422040_8746974941",
+    "feature_file": "data/features/st_peters_square__30422040_8746974941.npz",
+    "raw_sha256": "98d6f478e72ba4cee5ce19b88374aaa7f30cfd653663c48c2b9357a33dde9b4a",
+    "feature_sha256": "104cf15cb76c60b928c10785968b16b79bb5e3eda66424a18e8b5605c9b8b65c",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__35601329_4268805404",
+    "feature_file": "data/features/st_peters_square__35601329_4268805404.npz",
+    "raw_sha256": "9cdb46740799d5062ab147580c6ed3a57921d8ba138198d556e987784862e4da",
+    "feature_sha256": "ffaf0c9b098ce90443825cbf1a0a31cabeea783b7f43491a2b00c40a3d1a9a62",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__40189049_4526520614",
+    "feature_file": "data/features/st_peters_square__40189049_4526520614.npz",
+    "raw_sha256": "2b484169eaa42eec63685c1b1b118878ce95d1bef1ac364631e3a89ed4651a11",
+    "feature_sha256": "e73cfef31dc41b33acfac5a45f6a750539bf074c0243cd29ac4e60b0155f5cf8",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__40872338_3860687096",
+    "feature_file": "data/features/st_peters_square__40872338_3860687096.npz",
+    "raw_sha256": "374bb79e52f94660f9698182b98f0030b173f736bc96c222035cd96e3f223939",
+    "feature_sha256": "360629f73c21ea554c25873d07207de5f1ae5284fc670db6f9a753fc67247610",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__42479996_3595444190",
+    "feature_file": "data/features/st_peters_square__42479996_3595444190.npz",
+    "raw_sha256": "bffe7d5ea4813560d5fd89dd9f63fc45678dfff2582d9590068e4cb3154c03ff",
+    "feature_sha256": "c1f5678d432791c705e9081fadb750f21ecc50e42ad38f91fe165562860176e9",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__42983592_13868311745",
+    "feature_file": "data/features/st_peters_square__42983592_13868311745.npz",
+    "raw_sha256": "6f80ea690366e98748de583ffb12cd0089d960a957622578fdc3740cd77b8666",
+    "feature_sha256": "2d21c5a3fd8a0b834f88f32da7da76f831625f3ff07e2974936306916e92c1c7",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__43369779_8091507214",
+    "feature_file": "data/features/st_peters_square__43369779_8091507214.npz",
+    "raw_sha256": "2075608d07dd5b4832058d956a0726244b1fb4e8d3a8a8f704510b8908c1dd8e",
+    "feature_sha256": "a2bb3ad2b6e254e5db5b177043732da67a80c143928ff2174b42626a211539d5",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__43753249_471195516",
+    "feature_file": "data/features/st_peters_square__43753249_471195516.npz",
+    "raw_sha256": "68376fe04e77cf14d59c448f735eebe461af90caf4e1d121227c8f8a67d2f17d",
+    "feature_sha256": "e19920d72063406fe43ff60170805466b652f8c98fc83396fa991b2c6091cfba",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__46489108_4992495030",
+    "feature_file": "data/features/st_peters_square__46489108_4992495030.npz",
+    "raw_sha256": "a150cc6e9532630ec16a353346fa9f21fbeace0f1883a5735f9504f871e4cc6c",
+    "feature_sha256": "31cbe2f58489d2024956d106d2ebee608873d9c458bd5129c04f9e2eaff26051",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__47095256_3697444685",
+    "feature_file": "data/features/st_peters_square__47095256_3697444685.npz",
+    "raw_sha256": "b118443835f9b04b540dfa973679cf54c5dedfc9c8e341b8407efe84f7aa9a09",
+    "feature_sha256": "e033c43dd12092300272f46965c844aa46842681b19aff1d3188788d6b3614c3",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__48141965_9536256202",
+    "feature_file": "data/features/st_peters_square__48141965_9536256202.npz",
+    "raw_sha256": "a3f1a8cece61804273ec3c8f93f01be963a99b3a733421f92221b08e233c2b76",
+    "feature_sha256": "c388df6f5af8c1f7920cb748821e4bc1b79c9611c0c271503ff62ec9fc92d85d",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__49051288_1807193669",
+    "feature_file": "data/features/st_peters_square__49051288_1807193669.npz",
+    "raw_sha256": "348c79e3614dd7f64cd898ea5313f46fa6118cbf335cfa5dd072c0eac5cd11f2",
+    "feature_sha256": "e313789b879159ac7fb82fdc207bd0643ddd898e2507fbab24d6cb522e6241d9",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__51785794_625243412",
+    "feature_file": "data/features/st_peters_square__51785794_625243412.npz",
+    "raw_sha256": "538d43a1caedf29a24e42769b06a93be17cc250faafc97a89ea3c67676e12eff",
+    "feature_sha256": "d66708eba49dc06fc0a4602418af30afa4fbb80b93742ccac68b0464a11504b0",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__52861435_2964608440",
+    "feature_file": "data/features/st_peters_square__52861435_2964608440.npz",
+    "raw_sha256": "e4fc872b392b293a42fa7a05869950f15aa7339a0e549de0fcbe0929054c1919",
+    "feature_sha256": "828a7a7a863b687ef8f8b28cd6aac43389f6b0e00327ad838039d9f1ba877ece",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__56634435_519467706",
+    "feature_file": "data/features/st_peters_square__56634435_519467706.npz",
+    "raw_sha256": "53b840f5f2cf29fbaa2aa9d58878c451b4dda55f285a678833cd10dc2147eecb",
+    "feature_sha256": "309b42f60d211951ab0075f23591799f1ee3b6694d30e7cb1db063f9b0f78b56",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__57506682_932721",
+    "feature_file": "data/features/st_peters_square__57506682_932721.npz",
+    "raw_sha256": "0e04a14a4ac5b5122d94b7adf1ee3e322c1bc477509d81841f74f8ebef500806",
+    "feature_sha256": "6dd4b0b63f7ef96d8a45fdd5daf790a0a3eed3a2c3197b11129f184dffc98de4",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__58625779_4250521833",
+    "feature_file": "data/features/st_peters_square__58625779_4250521833.npz",
+    "raw_sha256": "bb69fbc57ec76fe0cd63dc1140ccaa0fd89ae26d2ffd33f79a97aaacd35bee92",
+    "feature_sha256": "5e2da9cb7331c4065271f543606e32bf2595398a60f1e01380051e9dabeb5d3d",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__59018964_13568445963",
+    "feature_file": "data/features/st_peters_square__59018964_13568445963.npz",
+    "raw_sha256": "7dcfea4d85cedc063bbb8c6f9dc5ff8c7885015893a289361d658defe79a1483",
+    "feature_sha256": "ae3d382bb05e8ee9f3e26abc89c9bf9f2cafe03c8fe3a907c45b19ae0b5a60d5",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__59463264_5108351564",
+    "feature_file": "data/features/st_peters_square__59463264_5108351564.npz",
+    "raw_sha256": "6c03184c186fd089205305df276a3ae8401c76327b9e7266ab2e486d289ba697",
+    "feature_sha256": "a7f427723b064c63a1faa4ebb34167e923d83a1fa0caa4afc0c4c7aaca124b49",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__60246693_3514377317",
+    "feature_file": "data/features/st_peters_square__60246693_3514377317.npz",
+    "raw_sha256": "83cc7a248098ee07f4e5c9d96482c16e479a7116d637117ff5c3628b2be6e40f",
+    "feature_sha256": "7e3c6ba98e1d192cd998920f61dfbbcae765286ee468e35c6afc014d46adcf12",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__62271871_2381802273",
+    "feature_file": "data/features/st_peters_square__62271871_2381802273.npz",
+    "raw_sha256": "a2166403b927ff1f13f8d9437719180b304c01ea9ce9850042b77d3f1113df88",
+    "feature_sha256": "2feaefea807a3697f84bafa36a164852811f4a290e4ae8f5766bf240a6ad8f32",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__67407966_4358094261",
+    "feature_file": "data/features/st_peters_square__67407966_4358094261.npz",
+    "raw_sha256": "f531972094043777339e3cb8450e2a9691f995d3f4dbce2c19881bd28ebf596d",
+    "feature_sha256": "333dcf68f2cdf70de97e99d8cc15f16472b971327aab1b2b01729a89864b44d1",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__67962895_4081662170",
+    "feature_file": "data/features/st_peters_square__67962895_4081662170.npz",
+    "raw_sha256": "e9ee6684d0f2bbe9b78137d6cb45c712370dc6d42e4348872e887a5cffd6ab60",
+    "feature_sha256": "931dbb7e1722f3f2db6d19a62f26dc1eb2b82075dd75a374dbc397f4c23c923f",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__69202497_7501198556",
+    "feature_file": "data/features/st_peters_square__69202497_7501198556.npz",
+    "raw_sha256": "7860c8e06abcb7a1c40a45ade1cf1a7a2af1e05421c9aa415fd07a6c07408ffc",
+    "feature_sha256": "9a652fe79e8819ba9c029b7a12ef27c2155f4b7e3ff6495800d4be3fc555ac97",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__69830640_2884322557",
+    "feature_file": "data/features/st_peters_square__69830640_2884322557.npz",
+    "raw_sha256": "2773c3255c6839ae776eac898038492052f81b0d5629072d02706ff3f260d9f5",
+    "feature_sha256": "3e256ad575309b80b777877317448a07965a3ebf0ccd969aec23e704649d1d17",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__70411364_361789120",
+    "feature_file": "data/features/st_peters_square__70411364_361789120.npz",
+    "raw_sha256": "d8d5b27a27d381e610230c4b34e608c8d5919a6c412037790439301b4f368bb6",
+    "feature_sha256": "7edcd37c4dd2e29535aa48e0320a849c162d73375d4a0d15c3eda0b6c4588be5",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__70611917_5987268232",
+    "feature_file": "data/features/st_peters_square__70611917_5987268232.npz",
+    "raw_sha256": "2dfdb3d57ee8502f06a4a2dbf6c4e19c2f7eaeb3db7f700673ce7fb8596be8a1",
+    "feature_sha256": "536a728902399708f04a8d559b17cbe4105355285739f08e2b4ef00f316c3eb3",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__71900345_436505857",
+    "feature_file": "data/features/st_peters_square__71900345_436505857.npz",
+    "raw_sha256": "86a9cf981a5452991b5270e4d7bc2b005f38a5a307369b25eaba4b0131979b7d",
+    "feature_sha256": "9d3156cbdf104a576cb23fea2be28cd58292a2c9cd62f0e4076c2a6b5f5aa725",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__72539999_288046082",
+    "feature_file": "data/features/st_peters_square__72539999_288046082.npz",
+    "raw_sha256": "3b79e58012045626f978a68a563dd28c3d3c48aace5168845768ac01fa837199",
+    "feature_sha256": "1f2a693640a9116c747fac5828d2fd76141f068ef55714c06b5faa0f2589d63b",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__73058973_5746646370",
+    "feature_file": "data/features/st_peters_square__73058973_5746646370.npz",
+    "raw_sha256": "696dc48cadd5f3e1b84b3df6487ced676477e802bf823c9a776e5c0a8ff96885",
+    "feature_sha256": "892b25b3b06a5a7acc4c743cef4eefe50665707aaa9e212a1f7025c279ee0543",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__75464488_8690807252",
+    "feature_file": "data/features/st_peters_square__75464488_8690807252.npz",
+    "raw_sha256": "414d7a59a96586cf9c90ff94d96a05be3f94abf32080d83698f0dc3521a56925",
+    "feature_sha256": "18de843416a923f5d39a691d1323c4d5d9eb03c9e52d064299f507e9cc498e75",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__75643077_97353989",
+    "feature_file": "data/features/st_peters_square__75643077_97353989.npz",
+    "raw_sha256": "d1b6cf7afd83756ec9c7a8b85a950d13621123ce3d1a1892f13ed42a7097682b",
+    "feature_sha256": "a5b41ecb900818de9d96d86b6948219ed920c97d5763eae323deede052101b62",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__82891910_8557580346",
+    "feature_file": "data/features/st_peters_square__82891910_8557580346.npz",
+    "raw_sha256": "f5ce5051de723f225f9fd682d5f6fdfeea18a4584aba9e82fd39e510d7533692",
+    "feature_sha256": "c52933caa2414603ac4a5a66ceeb956f4dc8c31e869a0ea6aa5ee783a5f714a3",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__82969011_4694162217",
+    "feature_file": "data/features/st_peters_square__82969011_4694162217.npz",
+    "raw_sha256": "4ff133bdaf39f46c4f3813d773d63cf84f460f74062c21d4a0501d7b1dcf27e9",
+    "feature_sha256": "7692c83f0f89ede6d939e48ed6f3dbea81364b6f4511dbf644fc0d9f3b35be22",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__83834049_2256627953",
+    "feature_file": "data/features/st_peters_square__83834049_2256627953.npz",
+    "raw_sha256": "988deb4dff4b7a44601c99a748a3be8df6c29080e1f20c9298ae4b9b8844d9dd",
+    "feature_sha256": "f5282a6df065c40fa9a92e6fb798bbdb191acaca1728c583f91f649aa3dff5a4",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__86304403_6912630834",
+    "feature_file": "data/features/st_peters_square__86304403_6912630834.npz",
+    "raw_sha256": "bfcd2ca73bd42e551a757ed86dbbead07c0035aa675d04ef481373e91e16362a",
+    "feature_sha256": "47637dee33349ec025d9e5445570b26552720cb45462625e8198ca8b17be6030",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__89973786_8024710201",
+    "feature_file": "data/features/st_peters_square__89973786_8024710201.npz",
+    "raw_sha256": "336da02f8280a3e009dfe2f158082fec82a424e5eee5d2d037d70f3f2d9fb6e4",
+    "feature_sha256": "86a6bd10bb99956bdb7f76a7bedfdedec5697f16aeae65125d92783c4d052e2b",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__93418358_3108962558",
+    "feature_file": "data/features/st_peters_square__93418358_3108962558.npz",
+    "raw_sha256": "ab741de79ec4af96f5096f037c620693da03b33e16113b6378bbaca3dd4370d8",
+    "feature_sha256": "e12c76da641ee4fee2e06f8fb5d57a5d19a9f839b44127a3c71b2b7a92501865",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__95260621_11241567214",
+    "feature_file": "data/features/st_peters_square__95260621_11241567214.npz",
+    "raw_sha256": "adecc79da7e05565195ba03bc15eb9efecde0a59c09a9c0f350f86fbcf16c227",
+    "feature_sha256": "1577302a0a9ed66fe74e74bc89f5db868c2b175fc193779008bc1e3c66ebd95b",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__95820480_8478464113",
+    "feature_file": "data/features/st_peters_square__95820480_8478464113.npz",
+    "raw_sha256": "b560ae3ffd450d2a4fbad9d54824651b0fb003f824648c38e2980e00ad132f5c",
+    "feature_sha256": "b2e066b6e679a59242f3a5d46cfcfe195874627834af4a06bcb1944f36c95394",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__96441840_5987269620",
+    "feature_file": "data/features/st_peters_square__96441840_5987269620.npz",
+    "raw_sha256": "528a4ec1c17ed9d94a783938c0649cd142fffa6df560a738362e775994a624f1",
+    "feature_sha256": "bab1807c4114e89ea03db96ae3316f6ba4b92ad92817f0efdda6046e57ddb250",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__96864632_8689685357",
+    "feature_file": "data/features/st_peters_square__96864632_8689685357.npz",
+    "raw_sha256": "54c5cd475535ecb55bdba88b195d1933c717bc909a1d119b4a49ede2c8e84906",
+    "feature_sha256": "163ee2b186a86e227a4dc12452c7eb31f3cc1cd6ee1fdc3135486d622473ce49",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__98295942_2072901703",
+    "feature_file": "data/features/st_peters_square__98295942_2072901703.npz",
+    "raw_sha256": "5656d522fa500218e42df2ade74653dbed1a6caee10625d7f43ecc6fc7be5d20",
+    "feature_sha256": "47c411e6d1841c9de790f3e1228db64d2ad519ac33fcf9c7c30a284117c7cca1",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__99175391_4486295587",
+    "feature_file": "data/features/st_peters_square__99175391_4486295587.npz",
+    "raw_sha256": "f8c1e555c009859128981928c62ebfebe35d966753f45d5afc0985a2c022d0cd",
+    "feature_sha256": "7b0ec2e9cc05f731ed658beea09f40502d7b039169a889bbf0794e5321776960",
+    "count": 2048,
+    "failure": null
+  },
+  {
+    "id": "st_peters_square__99261069_5958624644",
+    "feature_file": "data/features/st_peters_square__99261069_5958624644.npz",
+    "raw_sha256": "b1968e8d9ec3c78a1cd953fbf816bfbbbd2d21e94f81f49e0fd39fc64da712ab",
+    "feature_sha256": "34d71e14d12f95ed4409c347b560b1a620f6666415a5e5fbf1e06b77f12631da",
+    "count": 2048,
+    "failure": null
+  }
+]
