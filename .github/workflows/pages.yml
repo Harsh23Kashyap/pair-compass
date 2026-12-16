@@ -25,10 +25,12 @@ jobs:
       - run: |
           python -m pip install -r requirements.txt
           python preflight.py
-          OPENBLAS_NUM_THREADS=1 python check.py
+          cp -R results audit-local
+          cp -R cloud audit-linux
+          OPENBLAS_NUM_THREADS=1 python check.py --out audit-local
           python check_projection.py
           python analyse.py
-          OPENBLAS_NUM_THREADS=1 python check.py --out cloud
+          OPENBLAS_NUM_THREADS=1 python check.py --out audit-linux
           python audit_platform.py
           python -c "import hashlib,json,pathlib; s=json.load(open('SCIENTIFIC_SEALS.json')); assert all(hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()==h for p,h in s.items())"
           node --check site/app.mjs
@@ -40,6 +42,8 @@ jobs:
           path: |
             results/REPRODUCTION.json
             cloud/
+            audit-local/VALIDATION.json
+            audit-linux/VALIDATION.json
           if-no-files-found: ignore
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

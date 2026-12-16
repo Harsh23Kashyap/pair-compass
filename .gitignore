@@ -2,3 +2,5 @@
 __pycache__/
 repeat/
 _site/
+audit-local/
+audit-linux/
