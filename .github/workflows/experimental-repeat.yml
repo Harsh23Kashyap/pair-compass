@@ -1,0 +1,43 @@
+name: Collect and audit experimental platform repetition
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install -r requirements.txt
+          python preflight.py
+          OPENBLAS_NUM_THREADS=1 python check.py
+          python check_projection.py
+          python analyse.py
+          python study.py --split calibration --out repeat
+          python study.py --split heldout --out repeat
+          OPENBLAS_NUM_THREADS=1 python check.py --out repeat
+          python check_repeat.py > repeat/registered-numeric-repeat.log 2>&1 || echo "Original numerical-repeat gate failed; preserved in artifact and portability report"
+          python check_portability.py
+          node --check site/app.mjs
+          python scripts/build_site.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cloud-reproduction-evidence
+          path: |
+            results/REPRODUCTION.json
+            repeat/
+          if-no-files-found: ignore

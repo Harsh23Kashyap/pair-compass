@@ -1,0 +1,76 @@
+{
+  "registered_numerical_reproduction_passed": false,
+  "post_failure_discrete_gate_passed": false,
+  "source_failed_run": 49831584665,
+  "scope": "Post-hoc audit of first preserved Linux diagnostic; no rerun/tuning. Original macOS outcomes remain canonical and sealed.",
+  "splits": [
+    {
+      "split": "calibration",
+      "pairs": 48,
+      "pairs_with_match_set_changes": 0,
+      "pairs_with_inlier_mask_changes": 2,
+      "pairs_with_10deg_label_changes": 1,
+      "pairs_with_spatial_decision_changes": 0,
+      "pairs_with_count41_decision_changes": 0,
+      "maximum_pose_error_difference_degrees": 3.628683834944624,
+      "local": {
+        "matched_count": {
+          "accepted": 36,
+          "correct": 30,
+          "wrong": 6
+        },
+        "spatial": {
+          "accepted": 36,
+          "correct": 26,
+          "wrong": 10
+        }
+      },
+      "linux": {
+        "matched_count": {
+          "accepted": 36,
+          "correct": 29,
+          "wrong": 7
+        },
+        "spatial": {
+          "accepted": 36,
+          "correct": 26,
+          "wrong": 10
+        }
+      }
+    },
+    {
+      "split": "heldout",
+      "pairs": 96,
+      "pairs_with_match_set_changes": 0,
+      "pairs_with_inlier_mask_changes": 6,
+      "pairs_with_10deg_label_changes": 2,
+      "pairs_with_spatial_decision_changes": 1,
+      "pairs_with_count41_decision_changes": 0,
+      "maximum_pose_error_difference_degrees": 81.45435968480476,
+      "local": {
+        "matched_count": {
+          "accepted": 68,
+          "correct": 35,
+          "wrong": 33
+        },
+        "spatial": {
+          "accepted": 86,
+          "correct": 38,
+          "wrong": 48
+        }
+      },
+      "linux": {
+        "matched_count": {
+          "accepted": 68,
+          "correct": 35,
+          "wrong": 33
+        },
+        "spatial": {
+          "accepted": 87,
+          "correct": 38,
+          "wrong": 49
+        }
+      }
+    }
+  ]
+}

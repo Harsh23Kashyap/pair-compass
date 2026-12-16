@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 
 def projection():
+ linux={c["id"]:c for split in ["calibration","heldout"] for c in json.loads(Path("cloud",split+".json").read_text())["cases"]}
  cases=[]
  for split in ['calibration','heldout']:
   for c in json.loads(Path('results',split+'.json').read_text())['cases']:
@@ -12,6 +13,7 @@ def projection():
    row['putative_matches']=len(c['matches']);row['shown_indices']=indices
    for key in ['points_a','points_b','inliers','sampson_estimated_px','sampson_pseudo_gt_px']:row[key]=[c[key][i] for i in indices] if c[key] else []
    row['matched_count_gate']=c['failure'] is None and c['inlier_count']>=41
+   other=linux[c["id"]];row["linux"]={k:other[k] for k in ["inlier_count","pose_error","spatial_gate","count20_gate"]};row["linux"]["matched_count_gate"]=other["failure"] is None and other["inlier_count"]>=41
    cases.append(row)
  return {'cases':cases,'summary':json.loads(Path('results/summary.json').read_text()),'projection':'At most150 evenly index-spaced matches per pair; full statistics and hulls use all matches.'}
 if __name__=='__main__':

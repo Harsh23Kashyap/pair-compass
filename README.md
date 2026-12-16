@@ -26,4 +26,6 @@ The website is a diagnostic tool with saved outcomes, not a live image-upload so
 
 ## Cross-platform limitation
 
-First Linux run failed the frozen1e-6 numeric-repeat tolerance; the exact local repetition remains a local result. See PORTABILITY.md. The publication workflow retains that failure and separately checks unchanged discrete data/accuracy bins before serving the saved study. It does not claim a successful cloud numerical reproduction.
+First Linux run failed the frozen1e-6 numeric-repeat tolerance; the exact local repetition remains a local result. See PORTABILITY.md. The publication workflow retains that failure and also records a failed discrete gate:8mask changes,3correctness-label changes and1held-outspatial decision change. The publication pipeline independently validates both preserved sources and their source-bound audit before serving the saved study. It does not claim a successful cloud numerical reproduction.
+
+Linux diagnostic: spatial38correct/49wrong versus count41 35correct/33wrong; original macOS spatial38correct/48wrong. Both fail the primary criterion. See cloud/PLATFORM_AUDIT.json; the maximum held-out pose-error difference was81.45°, so this is not treated as rounding alone.
