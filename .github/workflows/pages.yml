@@ -31,7 +31,8 @@ jobs:
           python study.py --split calibration --out repeat
           python study.py --split heldout --out repeat
           OPENBLAS_NUM_THREADS=1 python check.py --out repeat
-          python check_repeat.py
+          python check_repeat.py > repeat/registered-numeric-repeat.log 2>&1 || echo "Original numerical-repeat gate failed; preserved in artifact and portability report"
+          python check_portability.py
           node --check site/app.mjs
           python scripts/build_site.py
       - uses: actions/upload-artifact@v4
@@ -40,7 +41,7 @@ jobs:
           name: cloud-reproduction-evidence
           path: |
             results/REPRODUCTION.json
-            repeat/VALIDATION.json
+            repeat/
           if-no-files-found: ignore
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

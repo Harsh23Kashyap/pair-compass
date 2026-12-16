@@ -23,3 +23,7 @@ python -m http.server 4766 --directory _site
 The public feature bundle contains184 released-image numerical feature records. It permits rerunning exact matching and pose estimation without downloading or redistributing the original photos. The independent check can take several minutes. Cloud matching reproducibility is separate from the local raw-image extraction recorded in `results/RAW_EXTRACTION_REPRODUCTION.json`. Raw photos/PDFs are excluded. See PROTOCOL.md, PAPER_NOTES.md, FINDINGS.md and NOTICE.md for method, limitations and attribution. The source paper is https://arxiv.org/abs/2003.01587v5 and dataset entry is https://www.cs.ubc.ca/~kmyi/imw2020/data.html.
 
 The website is a diagnostic tool with saved outcomes, not a live image-upload solver or a deployment-safety certificate. Notes stay in your browser; exports include source IDs and cannot alter research results.
+
+## Cross-platform limitation
+
+First Linux run failed the frozen1e-6 numeric-repeat tolerance; the exact local repetition remains a local result. See PORTABILITY.md. The publication workflow retains that failure and separately checks unchanged discrete data/accuracy bins before serving the saved study. It does not claim a successful cloud numerical reproduction.
