@@ -8,9 +8,19 @@ function choose(){stop();current=data.cases.find(c=>c.id===$('pair').value);show
 function renderMatch(){
  const c=current,boxes=c.image_shapes.map(([h,w],i)=>{const scale=Math.min(410/w,300/h);return {x:i?550:40,y:60+(300-h*scale)/2,w:w*scale,h:h*scale,scale};});
  const point=(side,p)=>[boxes[side].x+p[0]*boxes[side].scale,boxes[side].y+p[1]*boxes[side].scale];let marks='';
- boxes.forEach((b,i)=>{marks+=`<rect x="${b.x}" y="${b.y}" width="${b.w}" height="${b.h}" fill="#f8f4ec" stroke="#9c8a75"/><text x="${b.x}" y="30" font-size="15" fill="#554239">Image ${i?'B':'A'} · ${c.image_shapes[i][1]} × ${c.image_shapes[i][0]} px</text>`;const hull=(i?c.hull_b:c.hull_a).map(p=>point(i,p).join(',')).join(' ');marks+=`<polygon points="${hull}" fill="${i?'#274ea1':'#946415'}" fill-opacity=".13" stroke="${i?'#274ea1':'#946415'}" stroke-width="1.5"/>`;});
+ boxes.forEach((b,i)=>{marks+=`<rect x="${b.x}" y="${b.y}" width="${b.w}" height="${b.h}" fill="#f8f4ec" stroke="#9c8a75"/>`;const hull=(i?c.hull_b:c.hull_a).map(p=>point(i,p).join(',')).join(' ');marks+=`<polygon points="${hull}" fill="${i?'#274ea1':'#946415'}" fill-opacity=".13" stroke="${i?'#274ea1':'#946415'}" stroke-width="1.5"/>`;});
  c.points_a.forEach((p,i)=>{const a=point(0,p),b=point(1,c.points_b[i]),active=i===shown,color=c.inliers[i]?'#7b2835':'#7d776c';marks+=`<line class="plot-line" x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${color}" opacity="${active?1:.10}" stroke-width="${active?2.5:.7}"/>`;if(active)for(const [x,y]of[a,b])marks+=`<circle cx="${x}" cy="${y}" r="5" fill="#274ea1" stroke="#f8f4ec" stroke-width="2"/>`;});
- $('geometry').innerHTML=`<title id="geometry-title">Measured correspondence geometry for ${sceneNames[c.scene]}</title><desc id="geometry-desc">Two released-image coordinate frames, with their actual aspect ratios. Polygons enclose all F-inliers. Lines show up to150 sampled putative correspondences, not photographs or reconstructed 3D geometry. The active correspondence is highlighted.</desc>${marks}<text x="40" y="402" font-size="14" fill="#554239">Hull A: ${fmt(c.hull_fraction_a*100,1)}% of image area</text><text x="550" y="402" font-size="14" fill="#554239">Hull B: ${fmt(c.hull_fraction_b*100,1)}% of image area</text>`;
+ $('geometry').innerHTML=`<title id="geometry-title">Measured correspondence geometry for ${sceneNames[c.scene]}</title><desc id="geometry-desc">Two released-image coordinate frames, with their actual aspect ratios. Polygons enclose all F-inliers. Lines show up to150 sampled putative correspondences, not photographs or reconstructed 3D geometry. The active correspondence is highlighted.</desc>${marks}`;
+ $('frame-key').replaceChildren(...c.image_shapes.map(([height,width],i)=>{
+   const item=document.createElement('div');
+   const title=document.createElement('dt');
+   const detail=document.createElement('dd');
+   title.textContent=i?'Image B · right':'Image A · left';
+   const fraction=i?c.hull_fraction_b:c.hull_fraction_a;
+   detail.textContent=`${width} × ${height} px · hull covers ${fmt(fraction*100,1)}%`;
+   item.append(title,detail);
+   return item;
+ }));
  $('match').max=Math.max(0,c.points_a.length-1);$('match').value=shown;$('match-label').textContent=`${shown+1} / ${c.points_a.length}`;
  const residual=c.sampson_estimated_px[shown],reference=c.sampson_pseudo_gt_px[shown];$('match-detail').textContent=`Source match ${c.shown_indices[shown]}: ${c.inliers[shown]?'F-inlier':'F-outlier'} by the estimator. Sampson distance: ${residual==null?'unavailable':fmt(residual,3)+' px'} under the estimated F; ${reference==null?'unavailable':fmt(reference,3)+' px'} under reference geometry. Neither label certifies a physical correspondence.`;
  $('match').setAttribute('aria-valuetext', `Match ${shown+1} of ${c.points_a.length}, ${c.inliers[shown]?'estimator inlier':'estimator outlier'}`);
